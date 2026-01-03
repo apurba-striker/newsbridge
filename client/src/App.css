@@ -1,0 +1,20 @@
+/* Global container for the dropdown menu */
+.language-dropdown {
+  position: absolute;
+  top: 20px; /* Position at the top */
+  right: 20px; /* Position to the right */
+  z-index: 1000; /* Ensure it appears on top */
+}
+
+/* Style the dropdown select element */
+.language-select {
+  padding: 8px 12px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.language-select:hover {
+  border-color: #0056b3;
+}
